@@ -21,6 +21,7 @@ I always wanted to play football, and kicking is my chance. I want to compete ag
 - [NCSA](https://www.ncsasports.org/football-recruiting/oregon/portland/wilson-high-school12/eli-gifford2)
 - [SportsRecruits](https://sportsrecruits.com/athlete/eli_gifford3)
 - [Prep Redzone](https://prepredzone.com/player/eli-gifford/)
+- [KT Recruiting](https://www.kt-recruiting.com/players/eli-gifford)
 - [Rivals](https://www.on3.com/rivals/eli-gifford-318247/)
 - [Chris Sailer Kicking](https://www.chrissailerkicking.com/player-rankings/eli-gifford/kickers/2028)
 - [Kohl's Kicking](https://www.kohlskicking.com/player-profiles/eli-gifford)
